@@ -998,7 +998,9 @@
     "mintage": "",
     "description": "Regular 1 € circulation coin of France.",
     "notes": "In 2022 France introduced a second series of €1 and €2 coins. The new design features oak and olive branches that form the tree of life and symbolise strength, solidity and peace. The tree and the motto stand within a hexagon.",
-    "imageFile": "076_France__1Euro_Regular.jpeg"
+    "imageFile": "076_France__1Euro_Regular.jpeg",
+    "designSeriesId": "fr-regular-05",
+    "series": ""
   },
   {
     "id": "077",
@@ -1326,7 +1328,9 @@
     "mintage": "",
     "description": "Regular 1 € circulation coin of Netherlands.",
     "notes": "Second series: King Willem-Alexander is shown with the inscription \"Willem-Alexander Koning der Nederlanden\" (King of the Netherlands). The mint marks appear on either side of the year of issuance.",
-    "imageFile": "099_Netherlands__1Euro_Regular.jpeg"
+    "imageFile": "099_Netherlands__1Euro_Regular.jpeg",
+    "designSeriesId": "nl-regular-02",
+    "series": ""
   },
   {
     "id": "100",
@@ -1368,7 +1372,9 @@
     "mintage": "",
     "description": "Regular 2 € circulation coin of Spain.",
     "notes": "Spain’s coins feature three designs with effigies of the King, Miguel de Cervantes and the cathedral of Santiago de Compostela. There are three series of coins in circulation. All are valid.\n\nFor the second series, the coins were slightly redesigned in 2010 in order to comply with the common guidelines issued by the European Commission. The year, for instance, is inscribed on the inner part of the coin.\n\nThe first and second series show a portrait of King Juan Carlos I de Borbón y Borbón.",
-    "imageFile": "102_Spain__2Euro_Regular.jpeg"
+    "imageFile": "102_Spain__2Euro_Regular.jpeg",
+    "designSeriesId": "es-regular-03",
+    "series": ""
   },
   {
     "id": "103",
@@ -1383,7 +1389,8 @@
     "mintage": "",
     "description": "Regular 2 € circulation coin of Spain.",
     "notes": "Spain’s coins feature three designs with effigies of the King, Miguel de Cervantes and the cathedral of Santiago de Compostela. There are three series of coins in circulation. All are valid.\n\nFor the second series, the coins were slightly redesigned in 2010 in order to comply with the common guidelines issued by the European Commission. The year, for instance, is inscribed on the inner part of the coin.\n\nIn 2015, Spain introduced a third series of €1 and €2 coins showing the new King Felipe VI and the country code ‘ESPAÑA 2015’. The mint mark appears at the right of the effigy.",
-    "imageFile": "103_Spain__2Euro_Regular.jpeg"
+    "imageFile": "103_Spain__2Euro_Regular.jpeg",
+    "designSeriesId": "es-regular-04"
   },
   {
     "id": "104",
